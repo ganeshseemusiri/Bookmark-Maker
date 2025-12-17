@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bookmark Maker</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="app-container">
+    <h1 class="heading">Bookmark Maker</h1>
+
+    <form id="bookmarkForm" class="form-container">
+      <div class="input-group">
+        <label for="siteNameInput">Site Name</label>
+        <input type="text" id="siteNameInput" />
+        <p id="siteNameErrMsg" class="error-msg"></p>
+      </div>
+
+      <div class="input-group">
+        <label for="siteUrlInput">Site URL</label>
+        <input type="text" id="siteUrlInput" placeholder="https://example.com" />
+        <p id="siteUrlErrMsg" class="error-msg"></p>
+      </div>
+
+      <button type="submit" id="submitBtn">Add Bookmark</button>
+    </form>
+
+    <ul id="bookmarksList" class="bookmarks-list"></ul>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>

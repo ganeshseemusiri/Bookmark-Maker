@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  font-family: Roboto, Arial, sans-serif;
+  background-color: #2d3a8c;
+}
+
+.app-container {
+  background-color: #f5f7fa;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.heading {
+  text-align: center;
+  color: #21396c;
+}
+
+.form-container {
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 6px;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  color: #7b8794;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #cbd2d9;
+  border-radius: 4px;
+}
+
+.error-msg {
+  color: #dc3545;
+  font-size: 12px;
+}
+
+button {
+  background-color: #21396c;
+  color: #ffffff;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.bookmarks-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin-top: 20px;
+}
+
+.bookmarks-list li {
+  background-color: #ffffff;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #e4e7eb;
+  border-radius: 4px;
+}
+
+.bookmarks-list a {
+  text-decoration: none;
+  color: #2d3a8c;
+  font-weight: 500;
+}
